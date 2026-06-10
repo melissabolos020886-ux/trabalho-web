@@ -1,0 +1,641 @@
+/* =========================================================
+   RESET GERAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CORPO DO SITE
+========================================================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff7f7;
+    color: #444;
+}
+
+
+/* =========================================================
+   HEADER / TOPO
+========================================================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 50px;
+    margin: 10px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 10px rgba(214, 54, 54, 0.363);
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+
+    box-shadow: 0 4px 15px rgba(217, 91, 91, 0.3);
+}
+
+.logo h2 {
+    font-family: 'Montserrat', cursive;
+    font-size: 30px;
+    color: #d95b5b;
+}
+
+
+/* =========================================================
+   MENU DE NAVEGAÇÃO
+========================================================= */
+
+nav {
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+
+    color: #444;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d95b5b;
+}
+
+
+/* =========================================================
+   PESQUISA
+========================================================= */
+
+.pesquisa {
+    display: flex;
+
+    background: #fff0f0;
+
+    padding: 5px;
+
+    border-radius: 30px;
+}
+
+.pesquisa input {
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 10px;
+}
+
+.pesquisa button {
+    border: none;
+
+    background: #d95b5b;
+    color: white;
+
+    padding: 10px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   ÁREA PRINCIPAL
+========================================================= */
+
+.principal {
+    height: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            #881f1f8c,
+            #881f1f8c
+        ),
+        url("../imagens/WhatsApp\ Image\ 2026-05-14\ at\ 15.13.0012345.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.principal::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 150px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #fff7f7
+    );
+}
+
+
+/* =========================================================
+   TEXO PRINCIPAL
+========================================================= */
+
+.texto {
+    position: relative;
+    z-index: 2;
+
+    max-width: 800px;
+
+    padding: 10px;
+
+    color: white;
+
+    font-family: 'Satisfy', cursive;
+}
+
+.texto h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    margin-bottom: 30px;
+
+    font-size: 22px;
+    font-family: 'Poppins', sans-serif;
+
+    color: white;
+}
+
+.texto button {
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #d95b5b;
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.texto button:hover {
+    background: #c74d4d;
+}
+
+
+/* =========================================================
+   IMAGEM PRINCIPAL
+========================================================= */
+
+.imagem img {
+    width: 400px;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.cards {
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+
+    padding: 40px;
+
+    flex-wrap: wrap;
+
+    margin-top: -50px;
+
+    position: relative;
+    z-index: 3;
+}
+
+.card {
+    width: 300px;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2,
+.card h3 {
+    margin-bottom: 15px;
+
+    color: #d95b5b;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+
+    transition: 0.5s ease;
+}
+
+.card img:hover {
+    transform: scale(1.2);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+
+/* =========================================================
+   PRODUTOS
+========================================================= */
+
+.container {
+    padding: 60px 10%;
+}
+
+.titulo {
+    margin-bottom: 40px;
+
+    text-align: center;
+
+    font-size: 38px;
+
+    color: #c85a5a;
+}
+
+.produtos {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+}
+
+.preco {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   BOTÃO WHATSAPP
+========================================================= */
+
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 15px;
+    padding: 12px 22px;
+
+    background: #25D366;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 50px;
+
+    transition: 0.3s;
+
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.5);
+}
+
+.btn-whatsapp i {
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   SOBRE
+========================================================= */
+
+.sobre {
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+
+    flex-wrap: wrap;
+}
+
+.sobre img {
+    width: 400px;
+
+    border-radius: 20px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto h2 {
+    margin-bottom: 20px;
+
+    color: #c85a5a;
+}
+
+
+/* =========================================================
+   FORMULÁRIO DE CONTATO
+========================================================= */
+
+.formulario {
+    max-width: 600px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+
+    padding: 15px;
+    margin-bottom: 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.formulario button {
+    padding: 15px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #d46a6a;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background: #b84f4f;
+}
+
+
+/* =========================================================
+   IMAGENS
+========================================================= */
+
+img {
+    max-width: 100%;
+
+    border-radius: 20px;
+}
+
+
+/* =========================================================
+   FOOTER / RODAPÉ
+========================================================= */
+
+footer {
+    margin-top: 60px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    background: #d46a6a;
+    color: white;
+}
+/* =========================================================
+   ANIMAÇÕES
+========================================================= */
+
+body {
+    opacity: 1;
+    transition: opacity 1s ease;
+}
+
+body.carregado {
+    opacity: 1;
+}
+
+
+/* =========================================================
+   REVEAL ANIMATION
+========================================================= */
+
+.card,
+.sobre,
+.formulario,
+.texto {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.card,
+.sobre,
+.formulario,
+.texto {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.8s ease;
+}
+.animar {
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.animar.ativo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   BOTÃO VOLTAR AO TOPO
+========================================================= */
+
+#topo {
+    position: fixed;
+
+    bottom: 20px;
+    right: 20px;
+
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #d95b5b;
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    display: none;
+
+    z-index: 999;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+#topo:hover {
+    transform: scale(1.1);
+    background: #c74d4d;
+}
+
+/* =========================================================
+   MENU MOBILE
+========================================================= */
+
+.menu-mobile {
+    display: none;
+
+    background: #d95b5b;
+    color: white;
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+/* =========================================================
+   RESPONSIVIDADE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav.ativo {
+        display: flex;
+    }
+
+    .menu-mobile {
+        display: block;
+    }
+
+    .texto h1 {
+        font-size: 42px;
+    }
+
+    .texto p {
+        font-size: 18px;
+    }
+
+    .imagem img {
+        width: 250px;
+    }
+
+    .sobre {
+        flex-direction: column;
+    }
+
+    .sobre img {
+        width: 100%;
+    }
+}
+ .card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+ }
+ .card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 20px;
+    transition: transform 0.5s ease;
+    cursor: pointer;
+ }
+ /*efeito de zoom ao passar o mouse sobre a imagem do card*/
+ .card:hover img {
+    transform: scale(1.2);
+ }  
